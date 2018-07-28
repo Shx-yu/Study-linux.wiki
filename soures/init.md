@@ -1,8 +1,12 @@
 # 第一章开机加载
 ![加载流程图](images/init.png)
+
 1)bios自检内核引导。读取/boot目录内核.
+
 2)读取etc/inittab。init(进程起点)CentOS 7 /usr/lib/systemd/system、 /etc/systemd/system
+
 3)根据运行级别运行哪些程序:
+
 Linux系统有7个运行级别(runlevel):
 	级别0：系统停机状态，系统默认运行级别不能设为0，否则不能正常启动
 	级别1：单用户工作状态，root权限，用于系统维护，禁止远程登陆
@@ -13,5 +17,7 @@ Linux系统有7个运行级别(runlevel):
 	级别6：系统正常关闭并重启，默认运行级别不能设为6，否则不能正常启动
 
 4)init配置文件调用/etc/rc.d/rc.sysinit(激活分区，检查磁盘，加载硬件模块)
+
 5)/etc/rc.d/rc执行/etc/rc.d/rc5.d/下所有脚本，方便改变级别时，停止重启开始等
+
 6)rc执行完返回init，系统环境、进程都启动好了。打开tty1-tty6等6个终端。
