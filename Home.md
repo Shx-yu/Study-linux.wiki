@@ -1,5 +1,5 @@
 ## Linux简介何流程
-## 第一章[开机加载](soures/init.md)
+## 第一章[开机加载](https://github.com/Shx-yu/Study-linux/wiki/init)
 ## 第二章[目录结构](soures/directory.md)
 ## 第三章[文件属性与目录管理](soures/file.md)
 ## 第四章[用户与用户组](soures/usr.md)
