@@ -1,5 +1,5 @@
-第二章目录结构 
-![目录结构](soures/directory.jpg)
+## 第二章目录结构 
+![目录结构](images/directory.jpg)
 
 /bin：
 bin是Binary的缩写, 这个目录存放着最经常使用的命令。

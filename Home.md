@@ -6,7 +6,6 @@
 ## 第五章[man命令查询](https://github.com/Shx-yu/Study-linux/wiki/man)
 ## 第六章[shell](https://github.com/Shx-yu/Study-linux/wiki/shell)
 ## 第七章[磁盘管理](https://github.com/Shx-yu/Study-linux/wiki/disk)
-## 第八章[yum](https://github.com/Shx-yu/Study-linux/wiki/yum)
 ## 注意:
 /%s		查询/需要转义字符\。（\/表示/）
 
