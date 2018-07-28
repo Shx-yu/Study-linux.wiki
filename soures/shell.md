@@ -1,9 +1,5 @@
 ## 第六章shell
 
-http:#www.runoob.com/linux/linux-shell.html
-
-https:#learnxinyminutes.com/docs/powershell/
-
 #!/bin/bash		#文件开头指定bash
 
 运行:
