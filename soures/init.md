@@ -22,4 +22,3 @@ Linux系统有7个运行级别(runlevel):
 5)/etc/rc.d/rc执行/etc/rc.d/rc5.d/下所有脚本，方便改变级别时，停止重启开始等
 
 6)rc执行完返回init，系统环境、进程都启动好了。打开tty1-tty6等6个终端。
-
