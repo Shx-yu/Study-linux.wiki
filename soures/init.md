@@ -1,5 +1,5 @@
 # 第一章开机加载
-![加载流程图](/init.png)
+![加载流程图](soures/init.png)
 
 1)bios自检内核引导。读取/boot目录内核。
 2)读取etc/inittab。init(进程起点)CentOS 7 /usr/lib/systemd/system、 /etc/systemd/system
