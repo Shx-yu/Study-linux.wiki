@@ -7,6 +7,8 @@
 ## 第六章[shell](/soures/shell.md)
 ## 第七章[磁盘管理](/soures/disk.md)
 ## 第八章[yum](/soures/yum.md)
-## 注意
+## 注意:
+/%s		查询/需要转义字符\。（\/表示/）
+
 
 
